@@ -118,3 +118,44 @@ License, Version 2.0 (see LICENSE for full text).
 
 Many people have contributed to Ibex through the years. Please have a look at
 the [credits file](CREDITS.md) and the commit history for more information.
+
+## Ibex RISC-V Core Simulation Project
+
+### Project Overview
+This project demonstrates the simulation of the official lowRISC Ibex RISC-V processor core using the Ibex Simple System.
+
+### Objectives
+- Set up the official Ibex RISC-V core.
+- Build the Ibex Simple System using Verilator.
+- Run the simulation and generate waveform output.
+- Observe clock and reset signals using GTKWave.
+
+### Tools and Technologies
+- SystemVerilog
+- Verilator
+- FuseSoC
+- RISC-V GCC Toolchain
+- GTKWave
+- Git and GitHub
+
+### Simulation Steps
+1. Downloaded the official Ibex source code.
+2. Configured the simulation environment using FuseSoC.
+3. Built the Ibex Simple System using Verilator.
+4. Compiled the RISC-V test program.
+5. Executed the simulation and generated an FST waveform.
+6. Opened the waveform using GTKWave.
+
+### Waveform Analysis
+The generated waveform was opened in GTKWave. The IO_CLK and IO_RST_N signals were observed.
+
+### Screenshots
+
+#### Ibex Simulation Waveform
+![Ibex Waveform](ibex_waveform.png.png)
+
+#### GitHub Upload
+![GitHub Upload](ibex_github_push_success.png.png)
+
+### Conclusion
+Successfully built the Ibex Simple System simulation environment and generated a waveform using Verilator. The waveform was viewed and analyzed using GTKWave.
